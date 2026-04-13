@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "智旅",
+    "slug": "zhilv",
+    "scheme": "zhilv",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-router"
+    ],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

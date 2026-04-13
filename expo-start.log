@@ -1,0 +1,5 @@
+env: load .env
+env: export GEMINI_API_KEY GEMINI_MODEL AI_PROXY_PORT EXPO_PUBLIC_AI_MODE
+Starting project at C:\Users\Administrator\Desktop\视频智能学习2.0\zhilv-agent-kit
+› Port 8081 is being used by another process
+› Skipping dev server

@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.expo-shared/
+dist/
+coverage/
+web-build/
+*.log
+*.env
+*.env.*
+__expo_base/
+__expo_router/

@@ -1,0 +1,21 @@
+# Cursor Rules for 智旅
+
+## Project Context
+**App:** 智旅  
+**Stack:** Expo, React Native, TypeScript, Expo Router, AsyncStorage, Zod, Gemini API  
+**Stage:** MVP Development  
+**User Level:** A - Vibe-coder / learning basics
+
+## Directives
+1. Read `AGENTS.md` before doing anything substantial.
+2. Use `agent_docs/` as the detailed source of truth.
+3. Plan first, then implement one feature at a time.
+4. Test or manually verify after each feature.
+5. Explain code and trade-offs in simple language.
+6. Keep the app mobile-first and demo-ready.
+7. Do not drift outside MVP scope.
+
+## Commands
+- `npx expo start`
+- `npm test`
+- `npm run lint`

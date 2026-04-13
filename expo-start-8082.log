@@ -1,0 +1,10 @@
+env: load .env
+env: export GEMINI_API_KEY GEMINI_MODEL AI_PROXY_PORT EXPO_PUBLIC_AI_MODE
+Starting project at C:\Users\Administrator\Desktop\视频智能学习2.0\zhilv-agent-kit
+Starting Metro Bundler
+Waiting on http://localhost:8082
+Logs for your project will appear below.
+Web node_modules\expo-router\entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web node_modules\expo-router\entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.5% (755/759)
+Web Bundled 5409ms node_modules\expo-router\entry.js (853 modules)
+ LOG  [web] Logs will appear in the browser console
